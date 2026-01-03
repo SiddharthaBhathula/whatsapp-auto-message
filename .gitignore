@@ -1,0 +1,12 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# PyWhatKit auto-generated file
+PyWhatKit_DB.txt
+
+# Environment / secrets (future-proof)
+.env
+
+# OS junk (Windows)
+Thumbs.db
